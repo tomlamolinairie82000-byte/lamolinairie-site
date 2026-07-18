@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lamolinairie — Développeur web indépendant à Montauban</title>
+  <meta name="description" content="Création de sites vitrines modernes pour les indépendants et petites entreprises. Basé à Montauban (82).">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Fond : dégradé + halos lumineux, fixes derrière tout le contenu -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-green"></div>
+    <div class="orb orb-blue-soft"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">lamolinairie<span class="logo-dot">.</span></a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#services">Services</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#apropos">À propos</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary btn-small header-cta">Démarrer un projet</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="badge enter enter-1">// développeur web — sites vitrines</span>
+          <h1 class="enter enter-2">Un site vitrine qui donne <span class="grad-text">immédiatement confiance</span>.</h1>
+          <p class="hero-sub enter enter-3">
+            Je conçois des sites vitrines modernes et soignés pour les indépendants
+            et petites entreprises qui veulent une présence en ligne qui marque vraiment.
+          </p>
+          <div class="hero-actions enter enter-4">
+            <a href="tel:+33688493714" class="btn btn-primary js-copy" data-copy="06 88 49 37 14" data-copy-msg="Numéro copié — 06 88 49 37 14">Appeler — 06 88 49 37 14</a>
+            <a href="mailto:tomlamolinairie.82000@gmail.com" class="btn btn-ghost js-copy" data-copy="tomlamolinairie.82000@gmail.com" data-copy-msg="Email copié — tomlamolinairie.82000@gmail.com">Écrire un email</a>
+          </div>
+        </div>
+
+        <div class="hero-visual enter enter-3" id="hero-visual" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-bar">
+              <span class="dot dot-blue"></span><span class="dot dot-green"></span><span class="dot dot-line"></span>
+              <span class="mock-url">lamolinairie.fr</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-badge">Votre activité</div>
+              <div class="mock-line mock-line-1"></div>
+              <div class="mock-line mock-line-2"></div>
+              <div class="mock-cta"></div>
+              <div class="mock-tile"></div>
+            </div>
+            <div class="mock-glow"></div>
+          </div>
+          <span class="floaty floaty-1"></span>
+          <span class="floaty floaty-2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MANIFESTE ===== -->
+    <section class="manifesto">
+      <div class="container manifesto-inner reveal">
+        <p class="eyebrow">// philosophie</p>
+        <p class="manifesto-text">
+          La simplicité n'est pas un manque d'ambition.
+          <span class="grad-text">C'est un choix de design.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="eyebrow reveal">// services</p>
+        <h2 class="reveal">Ce que je peux faire pour vous</h2>
+
+        <div class="card-grid">
+          <article class="glass-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="5" y="9" width="30" height="22" rx="3"/>
+                <path d="M5 16h30"/>
+                <circle cx="10.5" cy="12.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3>Création de site vitrine</h3>
+            <p>Un site clair, pensé pour présenter votre activité, vos prestations et vos coordonnées — sans superflu.</p>
+          </article>
+
+          <article class="glass-card reveal">
+            <div class="card-icon card-icon-green">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M9 21a11 11 0 1 1 3.6 8.2"/>
+                <path d="M9 31.6v-6.4h6.4"/>
+              </svg>
+            </div>
+            <h3>Refonte de site existant</h3>
+            <p>Votre site a vieilli ou n'est plus clair&nbsp;? Je le repense pour le rendre plus simple, plus rapide et plus lisible.</p>
+          </article>
+
+          <article class="glass-card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M20 6v13l8.5 8.5"/>
+                <circle cx="20" cy="20" r="14"/>
+              </svg>
+            </div>
+            <h3>Mise en ligne &amp; nom de domaine</h3>
+            <p>Je m'occupe de l'hébergement et de la mise en ligne pour que votre site soit accessible rapidement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TARIFS ===== -->
+    <section class="pricing" id="tarifs">
+      <div class="container">
+        <p class="eyebrow reveal">// tarifs</p>
+        <h2 class="reveal">Une formule simple, un tarif clair</h2>
+        <p class="section-sub reveal">Deux façons de travailler ensemble, selon votre projet.</p>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card-featured reveal">
+            <span class="price-tag">Le plus demandé</span>
+            <h3>Site vitrine</h3>
+            <p class="price-amount">700&nbsp;€</p>
+            <p class="price-note">Prix fixe, tout compris</p>
+
+            <ul class="price-list">
+              <li>Jusqu'à 5 pages (Accueil, Services, À propos, Réalisations, Contact)</li>
+              <li>Design sur mesure, responsive mobile &amp; tablette</li>
+              <li>Mise en ligne et configuration de l'hébergement</li>
+              <li>Optimisation de base pour les moteurs de recherche (SEO)</li>
+              <li>Livraison en 2 à 3 semaines</li>
+            </ul>
+
+            <a href="tel:+33688493714" class="btn btn-primary price-cta js-copy" data-copy="06 88 49 37 14" data-copy-msg="Numéro copié — 06 88 49 37 14">Choisir cette formule</a>
+          </article>
+
+          <article class="price-card reveal">
+            <h3>Projet sur mesure</h3>
+            <p class="price-amount">Sur devis</p>
+            <p class="price-note">Pour les besoins spécifiques</p>
+
+            <ul class="price-list">
+              <li>Refonte de site ou projet avec plus de pages</li>
+              <li>Fonctionnalités spécifiques (réservation, boutique en ligne, multilingue…)</li>
+              <li>Accompagnement personnalisé selon vos besoins</li>
+              <li>Devis gratuit, établi après un échange rapide</li>
+            </ul>
+
+            <a href="mailto:tomlamolinairie.82000@gmail.com" class="btn btn-ghost price-cta js-copy" data-copy="tomlamolinairie.82000@gmail.com" data-copy-msg="Email copié — tomlamolinairie.82000@gmail.com">Demander un devis</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="apropos">
+      <div class="container about-inner">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="avatar-ring">
+            <span class="avatar-letter">T</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow">// à propos</p>
+          <h2>Tom, développeur web indépendant</h2>
+          <p>
+            Basé à Montauban, j'accompagne les artisans, commerçants et indépendants
+            qui veulent une présence en ligne simple et efficace.
+          </p>
+          <p class="pull-quote">Pas de jargon, pas de superflu&nbsp;: un site qui vous ressemble.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RÉALISATIONS ===== -->
+    <section class="work" id="realisations">
+      <div class="container">
+        <p class="eyebrow reveal">// réalisations</p>
+        <h2 class="reveal">Quelques projets</h2>
+        <p class="section-sub reveal">Mes prochaines réalisations seront présentées ici.</p>
+
+        <div class="card-grid">
+          <a class="frame frame-project reveal" href="https://lelionvertpaysage.fr" target="_blank" rel="noopener">
+            <div class="frame-logo-wrap">
+              <img src="assets/images/lelionvert-logo.png" alt="Le Lion Vert" class="frame-logo">
+            </div>
+            <div class="frame-overlay"></div>
+            <div class="frame-content">
+              <span class="frame-label">Site vitrine</span>
+              <h3>Le Lion Vert</h3>
+              <span class="frame-visit">Voir le site →</span>
+            </div>
+          </a>
+          <article class="frame reveal">
+            <span class="frame-label">Bientôt disponible</span>
+            <h3>Projet à venir</h3>
+          </article>
+          <article class="frame reveal">
+            <span class="frame-label">Bientôt disponible</span>
+            <h3>Projet à venir</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container reveal">
+        <div class="contact-panel">
+          <p class="eyebrow">// contact</p>
+          <h2>Discutons de votre projet</h2>
+          <p class="contact-sub">Le plus simple, c'est de m'appeler ou de m'écrire directement.</p>
+
+          <div class="contact-links">
+            <a href="tel:+33688493714" class="contact-link js-copy" data-copy="06 88 49 37 14" data-copy-msg="Numéro copié — 06 88 49 37 14">
+              <span class="contact-label">Téléphone</span>
+              <span class="contact-value">06 88 49 37 14</span>
+            </a>
+            <a href="mailto:tomlamolinairie.82000@gmail.com" class="contact-link js-copy" data-copy="tomlamolinairie.82000@gmail.com" data-copy-msg="Email copié — tomlamolinairie.82000@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">tomlamolinairie.82000@gmail.com</span>
+            </a>
+          </div>
+
+          <p class="contact-footnote">Basé à Montauban (82) — interventions possibles à distance.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="logo">lamolinairie<span class="logo-dot">.</span></span>
+      <span class="footer-copy">© 2026 — Développeur web indépendant — Montauban</span>
+      <a href="#top" class="footer-top">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
